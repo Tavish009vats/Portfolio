@@ -518,3 +518,11 @@
                 gap: 8px;
             }
         }
+/* Upcoming projects and narrow screens */
+.upcoming-project { justify-content: center; }
+.project-header-row, .skill-header { flex-wrap: wrap; }
+@media (max-width: 420px) {
+    .skills-grid, .projects-grid { grid-template-columns: minmax(0, 1fr); }
+    .project-card { padding: 24px; }
+    .contact-val { overflow-wrap: anywhere; }
+}
